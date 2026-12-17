@@ -3,7 +3,7 @@
 
 package:
   name: r-deconvolver
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 08845cb67e0fc46c87f606dcb5e49d757ca0c401c8ad23e2080b4afe987d2ba4
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
